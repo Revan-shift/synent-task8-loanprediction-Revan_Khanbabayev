@@ -29,7 +29,7 @@ The dataset contains information about loan applicants, including:
 * `README.md`: Project documentation.
 
 ### 🎥 Demonstration Video
-[Insert your Video Link Here (YouTube/Google Drive)]
+https://drive.google.com/file/d/1MBUYhebJMMLvyKIx7rO7tHjU1bcGv5mi/view?usp=drive_link
 
 ---
 **Author:** Revan Khanbabayev
